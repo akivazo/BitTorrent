@@ -1,9 +1,9 @@
-This application offer graphic useface and logic for the BitTorrent Client application.
+This application offer graphic interface and logic for the BitTorrent Client application.
 
 Details:
 
 - The app will ebable to upload a torrent file directly or use the Magnet option to load a torrent into her.
-- The The app will attempt to download the the torrent data.
+- The app will attempt to download the torrent data.
 - After it was downloaded, the app will enable other latchers to download the torrent data (a.k.a uploading).
 - The app will enable deleting the torrent file alone or with the torrent data also.
 - The app will allow to pause downloading/upploading proccess in any time.
